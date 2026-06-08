@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "74074772585",
+    "project_id": "jobbridge-c02a5",
+    "storage_bucket": "jobbridge-c02a5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:74074772585:android:186fe18fe0a13a62d9bef8",
+        "android_client_info": {
+          "package_name": "com.jobbridge"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBB_tnlWteS3v37RmefFm0k6rUcxRkpPdM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
